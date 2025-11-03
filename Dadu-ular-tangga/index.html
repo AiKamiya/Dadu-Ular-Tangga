@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lempar Dadu</title>
+  <link rel="stylesheet" href="style-dadu.css">
+</head>
+<body>
+  <h1>Lempar Dadu 🎲</h1>
+
+  <!-- 🔹 ini tempat dadu 3D-nya muncul -->
+  <div id="scene"></div>
+
+  <button id="roll-btn">🎲 Lempar</button>
+  <p id="result">Hasil: -</p>
+  <audio id="sound" src="throw.wav"></audio>
+
+  <!-- 🔹 library Three.js dan Cannon -->
+
+  <script type="module" src="script-dadu.js"></script>
+</body>
+</html>
